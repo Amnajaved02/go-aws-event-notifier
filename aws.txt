@@ -1,0 +1,3 @@
+SQS Queue 
+ARN: some-arn
+URL: some-url
